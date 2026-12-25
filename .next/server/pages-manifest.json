@@ -1,9 +1,10 @@
 {
   "/_app": "pages/_app.js",
-  "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
-  "/blogs": "pages/blogs.js",
+  "/_error": "pages/_error.js",
   "/": "pages/index.js",
-  "/contact": "pages/contact.js",
-  "/about": "pages/about.js"
+  "/api/posts": "pages/api/posts.js",
+  "/categories/[slug]": "pages/categories/[slug].js",
+  "/api/categories": "pages/api/categories.js",
+  "/categories": "pages/categories.js"
 }
