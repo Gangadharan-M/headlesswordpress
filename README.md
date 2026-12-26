@@ -46,7 +46,6 @@ The Next.js application does not connect directly to a WordPress database. It us
 ```text
 headlesswordpress/
 |-- .env                    # Local WordPress API URL
-|-- .env.example            # Environment variable template
 |-- package.json            # Scripts and dependencies
 |-- package-lock.json       # Exact dependency versions
 |-- components/             # Reusable React components
